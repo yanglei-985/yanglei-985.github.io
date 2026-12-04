@@ -137,6 +137,111 @@
 "source": "youtube",
 "channel": "Latent Space",
 "desc": "At AI Engineer CODE, Thariq Shihipar revisits what he got wrong about coding agents, then asks what AI makes possible when people stay in the creative loop. He shows how the /human folder lets him tune a rock attack in h"
+},
+"de3fb4ee": {
+"title": "3 Steps to Write the Perfect IELTS Essay Introduction ✍️",
+"url": "https://www.youtube.com/shorts/UL8iu1fsD6k",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "A strong IELTS Writing Task 2 introduction can follow three steps: introduce the topic, paraphrase the question, and state your clear answer in a thesis. Keep the background sentence brief, and make sure your thesis resp"
+},
+"64591a5b": {
+"title": "Stuck at IELTS 6.5? Find What’s Holding Back Your Writing",
+"url": "https://www.youtube.com/shorts/pL4Ilu-L75s",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "If your IELTS Writing score isn’t moving, identify which of the four assessment criteria needs the most work: Task Response, Coherence and Cohesion, Lexical Resource, or Grammatical Range and Accuracy. Targeted feedback "
+},
+"8c342e63": {
+"title": "Never leave a blank",
+"url": "https://www.youtube.com/shorts/7NBTOTML1dY",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "No negative marking in IELTS Reading means a guess is free and a blank is not. Fill every box. #IELTS #IELTSReading #IELTSTips"
+},
+"c4eaed7a": {
+"title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
+"url": "https://www.youtube.com/watch?v=hwWlEuI359w",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://nasqret.github.io/riemann-rev/guide/proof-guide.pdf https://alpo.ge/remark.pdf Compression and bu"
+},
+"06f12450": {
+"title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+"url": "https://sessiongraph.ai/",
+"source": "hackernews",
+"channel": "HN · 81分",
+"desc": ""
+},
+"0bb59ac1": {
+"title": "datasette-agent 0.7a1",
+"url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette-agent 0.7a1 A small improvement to Datasette Agent : chat sessions could already open an iframe side panel that could then navigate to different pages. This version improves navigation by fragment hash"
+},
+"27d64174": {
+"title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+"url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationsh"
+},
+"401c30c8": {
+"title": "The Surprising Winners Of AI Coding",
+"url": "https://www.youtube.com/shorts/teNenCF-q_E",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Simon Willison (Co-creator of Django) explains who wins in the AI coding era"
+},
+"9b38e0b5": {
+"title": "I quit big tech to build with AI",
+"url": "https://drawsolve.com/blog/building-with-ai",
+"source": "hackernews",
+"channel": "HN · 670分",
+"desc": ""
+},
+"67bf4f3a": {
+"title": "The Paradox Of AI Coding",
+"url": "https://www.youtube.com/shorts/QT_0SA-8EtQ",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Despite the increased capability of AI coding, Simon Willison (Co-creator of Django) is working harder than ever"
+},
+"289dc653": {
+"title": "A Model Explosion: GPT 5.6 Sol, Grok 4.5 and Meta Muse Rewrite the Rules",
+"url": "https://www.youtube.com/watch?v=mWlCituW7wo",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "What a week in AI, for real. GPT 5.6 may actually beat Claude Fable, in what you get for your money, while the new Grok 4.5 and Meta Muse Spark 1.1 make the choice even harder. Uncovering a dozen nuggets of gold you may "
+},
+"ef540e23": {
+"title": "Claude Fable Blocked - 11 Quiet Details on What’s Next",
+"url": "https://www.youtube.com/watch?v=Qj71N0tBzRo",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "Claude Fable 5 banned, but what’s the bigger story. We go through 11 under-reported details, so you have the context to see what’s coming next for your use of AI. From whether the ban will last, what the possible motives"
+},
+"d51f0b9b": {
+"title": "Claude Code and What Comes Next",
+"url": "https://www.oneusefulthing.org/p/claude-code-and-what-comes-next",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "With the right tools, AI can accomplish impressive things"
+},
+"7c14d592": {
+"title": "The Best Marketers Are Allergic To AI",
+"url": "https://www.youtube.com/shorts/52zX-vp0Ags",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Why Hector Serrano (Former Head of Content, Wispr Flow) believes the best marketers are allergic to AI"
+},
+"a4fbf53e": {
+"title": "datasette 1.0a47",
+"url": "https://simonwillison.net/2026/Dec/2/datasette/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arr"
 }
 },
 "lr": 0.3,
