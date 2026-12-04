@@ -1,0 +1,44 @@
+name: daily-recs
+on:
+  schedule:
+    - cron: "0 23 * * *"      # 每天北京时间 07:00
+  workflow_dispatch:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: recs
+  cancel-in-progress: false
+jobs:
+  recs:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'like:') || startsWith(github.event.issue.title, 'skip:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: 学习反馈
+        if: github.event_name == 'issues'
+        env:
+          TITLE: ${{ github.event.issue.title }}
+        run: |
+          ACTION="${TITLE%%:*}"; ID="${TITLE#*:}"
+          python recs/recommend.py "$ACTION" "$ID"
+      - name: 生成今日推荐
+        if: github.event_name != 'issues'
+        run: python recs/recommend.py run
+      - name: 提交
+        run: |
+          git config user.name "recs-bot"
+          git config user.email "recs-bot@users.noreply.github.com"
+          git add recs
+          git diff --cached --quiet && exit 0
+          git commit -m "recs: ${{ github.event_name }} $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: 关闭反馈 issue
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue close ${{ github.event.issue.number }} -c "已学习 ✅" -R ${{ github.repository }}

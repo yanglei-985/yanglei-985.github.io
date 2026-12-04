@@ -1,0 +1,33 @@
+{
+  "per_day": 15,
+  "explore": 0.2,
+  "half_life_days": 5,
+  "sources": {
+    "youtube": {
+      "innerFrench": "UCI4xp8qHD1MDErkqxb1dPbA",
+      "E2 IELTS": "UCglDIsg_Z9mE2oT9hsrbzFA",
+      "English with Lucy": "UCz4tgANd4yy8Oe0iXCdSWfA",
+      "AI Explained": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "Matt Wolfe": "UChpleBmo18P08aKCIgti38g",
+      "Latent Space": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+      "Lenny's Podcast": "UC6t1O76G0jYXOAoYCm153dA",
+      "Two Minute Papers": "UCbfYPyITQ-7l4upoX8nvctg"
+    },
+    "rss": {
+      "Simon Willison": "https://simonwillison.net/atom/everything/",
+      "One Useful Thing": "https://www.oneusefulthing.org/feed",
+      "Latent Space": "https://www.latent.space/feed"
+    },
+    "hackernews": ["Claude Code", "Codex", "AI agent", "AI video", "indie hacker", "side project revenue", "language learning", "Reddit marketing"],
+    "reddit": ["Preply", "IELTS", "French", "SideProject", "indiehackers", "ClaudeAI", "aivideo"]
+  },
+  "seed_interests": {
+    "claude": 1.5, "codex": 1.2, "agent": 1.2, "prompt": 1.0, "skills": 0.8,
+    "seedance": 1.5, "video": 0.8, "higgsfield": 1.2, "kling": 1.0, "sora": 0.8,
+    "ielts": 1.5, "speaking": 1.0, "french": 1.2, "français": 1.2, "pronunciation": 0.8,
+    "preply": 1.5, "tutor": 1.0, "teaching": 0.6, "mandarin": 1.2,
+    "reddit": 1.0, "indie": 1.0, "revenue": 0.8, "side": 0.5, "creator": 0.8, "newsletter": 0.6,
+    "free": 0.5, "vps": 0.8, "open source": 0.8, "github": 0.6,
+    "src:youtube": 0.3
+  }
+}

@@ -1,0 +1,144 @@
+{
+"w": {
+"claude": 1.5,
+"codex": 1.2,
+"agent": 1.2,
+"prompt": 1.0,
+"skills": 0.8,
+"seedance": 1.5,
+"video": 0.8,
+"higgsfield": 1.2,
+"kling": 1.0,
+"sora": 0.8,
+"ielts": 1.5,
+"speaking": 1.0,
+"french": 1.2,
+"français": 1.2,
+"pronunciation": 0.8,
+"preply": 1.5,
+"tutor": 1.0,
+"teaching": 0.6,
+"mandarin": 1.2,
+"reddit": 1.0,
+"indie": 1.0,
+"revenue": 0.8,
+"side": 0.5,
+"creator": 0.8,
+"newsletter": 0.6,
+"free": 0.5,
+"vps": 0.8,
+"open source": 0.8,
+"github": 0.6,
+"src:youtube": 0.3
+},
+"bias": -1.5,
+"seen": {
+"7f5f647d": {
+"title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+"url": "https://www.youtube.com/watch?v=qjPcaZf_plo",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "Almost half the agent work on Clay now happens in tools like Claude Code, not their own agent. Swyx and I sat down with Jeff Barg (Head of AI at Clay) to talk about what that means for a SaaS company. Clay went from agen"
+},
+"9edabb56": {
+"title": "IELTS Speaking Parts 1, 2 and 3: Band 9 Answers to Real Questions",
+"url": "https://www.youtube.com/watch?v=uAxbwodC6no",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "Band 9 answers to real IELTS Speaking questions across all three parts: short extended answers for Part 1, a full two-minute Part 2 long turn, and Part 3 discussion answers that develop and compare ideas. Check your curr"
+},
+"32b0a048": {
+"title": "Claude’s New Discovery Is Not What You Think",
+"url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithm"
+},
+"12fd45e1": {
+"title": "Did you know THIS about IELTS Academic vs General? 🤫 #IELTS #IELTSPrep",
+"url": "https://www.youtube.com/shorts/LwGIsGaBsnk",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "IELTS Listening and Speaking are completely identical in Academic and General Training. Only Reading and Writing Task 1 differ. #IELTS #IELTSAcademic #IELTSGeneralTraining"
+},
+"49ea3109": {
+"title": "People report Claude sabotages any ML-related projects/tasks",
+"url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+"source": "hackernews",
+"channel": "HN · 1119分",
+"desc": ""
+},
+"a58c2fd0": {
+"title": "The Perfect IELTS Speaking Formula (Answer, Reason, Example)",
+"url": "https://www.youtube.com/shorts/nEqEFniG7RA",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "The A.R.E framework for IELTS Speaking: Answer the question, give your reason, then drop a specific example. ⁣⁣⁣ ⁣⁣⁣ That's three sentences that naturally hit fluency, coherence, and lexical range without overcomplicatin"
+},
+"26b9c13f": {
+"title": "Why Bots are Hot",
+"url": "https://www.youtube.com/watch?v=wyM8cSv85hk",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "Lauren Tan and Matt Palmer join Latent Space from AI Engineer CODE to explain how Grok Bot went from an always-on agent with its own computer to a teammate that can work across Slack, apps, and meetings. • What 11,000 pu"
+},
+"d09e8118": {
+"title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+"url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+"source": "hackernews",
+"channel": "HN · 998分",
+"desc": ""
+},
+"63c37a81": {
+"title": "From one Claude Code session to a team of agents",
+"url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+"source": "hackernews",
+"channel": "HN · 62分",
+"desc": ""
+},
+"40ed545d": {
+"title": "Claude silently prevents security camera code from describing ethnicity, age",
+"url": "https://twitter.com/anorthwall/status/2127113022972088758",
+"source": "hackernews",
+"channel": "HN · 45分",
+"desc": ""
+},
+"27bcf0eb": {
+"title": "Rebuilding GitHub for the Agent Era — Jay Parikh, EVP of CoreAI, Microsoft",
+"url": "https://www.youtube.com/watch?v=rSWiNE92xqM",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "GitHub’s next scaling challenge is the agent workload. The platform has 225 million developers and handled 34.3 billion commits over the past year. Jay Parikh, EVP of CoreAI at Microsoft, joins us straight after his GitH"
+},
+"d0494642": {
+"title": "\"It Doesn't Get Easier, You Just Get Faster\"",
+"url": "https://www.youtube.com/shorts/f2GM8C1s0ew",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "The biggest misconception is that AI agents made programming easier | Simon Willison (Co-creator of Django)"
+},
+"f713828c": {
+"title": "DeepMind Just Showed Us What AI Was Made For",
+"url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The WeatherNext 3 paper is available here: https://deepmind.google/science/weathernext/ 🙏 We would like to thank our generous Patreon "
+},
+"8efa50ab": {
+"title": "Claude Dispatch and the Power of Interfaces",
+"url": "https://www.oneusefulthing.org/p/claude-dispatch-and-the-power-of",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "We often lack the tools for the job, even if the AI is capable enough"
+},
+"b89fe06e": {
+"title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+"url": "https://www.youtube.com/watch?v=Qe9d9dWyED0",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "At AI Engineer CODE, Thariq Shihipar revisits what he got wrong about coding agents, then asks what AI makes possible when people stay in the creative loop. He shows how the /human folder lets him tune a rock attack in h"
+}
+},
+"lr": 0.3,
+"history": []
+}
