@@ -293,6 +293,111 @@
 "source": "blog",
 "channel": "Simon Willison",
 "desc": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arr"
+},
+"2f7c41d6": {
+"title": "AI Models Just Solved This Impossible Problem",
+"url": "https://www.youtube.com/shorts/NCLFx6cEHbI",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "If you asked Simon Willison (Co-creator of Django) about prompt injection at the start of 2026, he would have called it an impossible problem to solve. I asked him again, and his answer has changed."
+},
+"64d31b3d": {
+"title": "IELTS Writing Task 1: Academic vs General Training",
+"url": "https://www.youtube.com/shorts/o0fnVVh3hHE",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "Same task name, different task. IELTS Academic Writing Task 1 asks you to describe a chart, graph, map or process. General Training Task 1 asks you to write a letter. Task 2 is an essay in both versions, so confirm your "
+},
+"61f1d7eb": {
+"title": "The Tables Have Turned For Engineers",
+"url": "https://www.youtube.com/shorts/oRzpme1oMng",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Why every engineer now needs a marketing co-founder | Simon Willison (Co-creator of Django)"
+},
+"09b5f02e": {
+"title": "Book Your IELTS Test Date  #ielts",
+"url": "https://www.youtube.com/shorts/vob1a6zzXUU",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "Still waiting to book your IELTS test? ⏰ Don't let it stay on your to-do list! Take action today and find a test date that works for you. 📌 Book your IELTS test here: https://bxsearch.ielts.idp.com/rpt/partner/86ae71a5-4"
+},
+"e220e077": {
+"title": "Improve Your IELTS Vocabulary: Better Ways to Say “Very Happy”",
+"url": "https://www.youtube.com/shorts/pJZYH3-F9yc",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "Looking to improve your IELTS vocabulary? Try a more precise word than “very happy”—from glad and pleased to delighted, elated and euphoric. Get the Band 7+ vocabulary ebook for 20 IELTS topics here: https://bit.ly/47NBG"
+},
+"5b861bc4": {
+"title": "Claude AI Solved The Secret Of Black Holes",
+"url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://www.anthropic.com/research/claude-black-hole-physics https://hexagonmath.org/2611.00175v1 🙏 We wo"
+},
+"70730eba": {
+"title": "Claude Fable 5 - Full 319 page Breakdown",
+"url": "https://www.youtube.com/watch?v=haK1KoQWm18",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "Fable 5 is out - and it’s good, very good. But beyond the splashy demos, I want to bring you the 20+ nuggets from the 319 page system card, which I read in full, all day, plus benchmarks you may not have noticed. https:/"
+},
+"50650183": {
+"title": "Post-Quantum GitHub SSH",
+"url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+"source": "hackernews",
+"channel": "HN · 43分",
+"desc": ""
+},
+"9b0f6068": {
+"title": "November sponsors-only newsletter",
+"url": "https://simonwillison.net/2026/Dec/4/november/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact"
+},
+"b8a760fd": {
+"title": "Designing for Agents — Zeno Rocha, Resend",
+"url": "https://www.youtube.com/watch?v=bdIoODXsu8k",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "A coding agent opens a pull request and picks an email provider for you. How did it choose? Resend co-founder and CEO Zeno Rocha explores answer engine optimization (AEO) through a concrete example: which email provider "
+},
+"b02a6b9d": {
+"title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+"url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "Ode thinks there’s room to build a trillion-dollar services business with AI. So Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion behind that idea. Swyx and I sat down with Eddie "
+},
+"5722f6bd": {
+"title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+"url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return"
+},
+"3ea16f2b": {
+"title": "E188 N'apprenez pas le français en 2026",
+"url": "https://www.youtube.com/watch?v=AqxY-gvgiqM",
+"source": "youtube",
+"channel": "innerFrench",
+"desc": "Bonne année ! Pour ce premier épisode de 2026, Hugo a choisi un titre volontairement provocateur. Pourquoi déconseiller d'apprendre le français sur un podcast... d'apprentissage du français ? Les progrès des traducteurs "
+},
+"87cd5a37": {
+"title": "What else could you use this for?",
+"url": "https://www.youtube.com/shorts/7_pMINxEEPU",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Insta"
+},
+"f070035c": {
+"title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+"url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QC"
 }
 },
 "lr": 0.3,
