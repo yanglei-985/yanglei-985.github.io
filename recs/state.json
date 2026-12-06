@@ -398,6 +398,111 @@
 "source": "blog",
 "channel": "Latent Space",
 "desc": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QC"
+},
+"181b487e": {
+"title": "5 Vocabulary Swaps to Boost Your IELTS Writing Task 2 Score! ✍️ #shorts  #learnenglish #ielts",
+"url": "https://www.youtube.com/shorts/0vBhdkFAIUY",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "Upgrade your IELTS Writing Task 2 vocabulary with these 5 quick swaps! ✍️✨ ❌ I think ➡️ ✅ In my view ❌ But ➡️ ✅ However ❌ A lot of ➡️ ✅ A significant number of ❌ Things ➡️ ✅ Factors / issues ❌ Get better ➡️ ✅ Improve Voc"
+},
+"86ac1fc8": {
+"title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+"url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite dat"
+},
+"ea01d4ae": {
+"title": "Mistral Vibe: The coding agent for chonky codebases",
+"url": "https://mistral.ai/products/vibe/",
+"source": "hackernews",
+"channel": "HN · 345分",
+"desc": ""
+},
+"5f461180": {
+"title": "datasette-llm 0.2a0",
+"url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the sta"
+},
+"2cf06ff3": {
+"title": "Are You Suffering From AI Mania?",
+"url": "https://www.youtube.com/shorts/Y-Gr-wmp9G4",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "If you're shipping six releases in a single day, you might be suffering from AI mania | Simon Willison (Co-creator of Django)"
+},
+"9cc69693": {
+"title": "IELTS General Training or Academic?",
+"url": "https://www.youtube.com/shorts/FnJrrrAf1U8",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "The organisation receiving your score has already decided. Here’s how to find out. #IELTS #IELTSGeneralTraining #IELTSAcademic"
+},
+"ab734366": {
+"title": "False or Not Given",
+"url": "https://www.youtube.com/shorts/ZTAV7m3vVlQ",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "False or Not Given? One question settles it, and it stops you from over-choosing False. #IELTS #IELTSReading #IELTSGeneralTraining #IELTSTips"
+},
+"fd8325ec": {
+"title": "Did AI Just Break EVERYTHING??",
+"url": "https://www.youtube.com/shorts/MnpZBhxzFss",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Insta"
+},
+"64ad678b": {
+"title": "What is considered RUDE in the UK?",
+"url": "https://www.youtube.com/watch?v=uLyx5ZoLBA8",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "You might be being rude in England without even realising it. Here are the unwritten rules every Brit knows, and the mistakes that they will judge you for! Want to practise with Langua? *First create an account here on L"
+},
+"ba87027e": {
+"title": "AI is getting a little out of control",
+"url": "https://www.youtube.com/watch?v=xGzseSSStnw",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "Wow. Mathematical breakthroughs that would be called genius if done by humans. A secret message-board w/ AI agent swarms leaving notes read by future versions. Hassabis leaves CEO position, or was pushed out? Not to ment"
+},
+"3974a921": {
+"title": "E186 Pourquoi Toulouse est devenue la ville préférée des Français ?",
+"url": "https://www.youtube.com/watch?v=LxPB9lEv3ko",
+"source": "youtube",
+"channel": "innerFrench",
+"desc": "En 2025, ça y est, Toulouse a détrôné Lyon et est montée sur le podium des villes les plus peuplées de France. Mais pourquoi tant de personnes ont-elle décidé de s'installer dans cette commune du Sud-Ouest de la France ?"
+},
+"411c3c78": {
+"title": "Quoting Lawrence Lessig",
+"url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact "
+},
+"16053589": {
+"title": "AI News: This Is The Make or Break Week!!",
+"url": "https://www.youtube.com/watch?v=wqNIzUmNt9M",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Hire your own team of agents with Hyperagent for free here: https://hyperagent.com/login?utm_source=youtube&utm_medium=influencer&utm_campaign=MATT Anthropic’s IPO puts the AI bubble to the test as OpenAI and Google laun"
+},
+"caa406f2": {
+"title": "DeepMind Just Released The Best Thing AI Ever Did",
+"url": "https://www.youtube.com/watch?v=Cy7Wz6Z4TWU",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The DeepMind AlphaGenome paper is available here: https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-"
+},
+"4454c464": {
+"title": "Advent of Code 2026",
+"url": "https://adventofcode.com/2026",
+"source": "hackernews",
+"channel": "HN · 762分",
+"desc": ""
 }
 },
 "lr": 0.3,
