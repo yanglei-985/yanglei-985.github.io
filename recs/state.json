@@ -503,6 +503,111 @@
 "source": "hackernews",
 "channel": "HN · 762分",
 "desc": ""
+},
+"608e9d9d": {
+"title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+"url": "https://ghollbeck.github.io/claude-coke-blog/",
+"source": "hackernews",
+"channel": "HN · 127分",
+"desc": ""
+},
+"d1051b8a": {
+"title": "False or Not Given???",
+"url": "https://www.youtube.com/shorts/tUQ-Jh9LKtc",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "False or Not Given? One question settles it, and it stops you from over-choosing False. #IELTS #IELTSReading #IELTSGeneralTraining #IELTSTips"
+},
+"ff3bd231": {
+"title": "IELTS General Training vs Academic: Which Should You Sit (2026)",
+"url": "https://www.youtube.com/watch?v=xyrgXHUXgvc",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "IELTS General Training or Academic? It is not really your decision. The organisation receiving your score has already made it, and sitting the wrong version means sitting IELTS twice. In this video, Head Teacher Bailey g"
+},
+"cd557d9d": {
+"title": "IELTS General Training vs Academic Reading: Which Is Easier? #IELTSGeneralTraining #IELTSReading",
+"url": "https://www.youtube.com/shorts/U95uyVBAc1c",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "General Training Reading uses more practical, everyday texts, while Academic Reading features longer, more complex passages. But General Training has a higher scoring threshold: Band 7 typically takes around 34–35 correc"
+},
+"9da1c581": {
+"title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+"url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "Explore the 2026 Paper Index → https://lspapers.netlify.app/ We asked five people to pick one AI paper from 2026. We got four different answers. Daniel and swyx both picked Recursive Language Models, which lets a model w"
+},
+"a9990912": {
+"title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
+"url": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Forward deployed engineering is the fastest-growing role in tech, with job postings up 400% in the past year, yet few people understand what an FDE actually does. Jack Gaul is the Lead Deployed Software Engineer at Serva"
+},
+"557731bf": {
+"title": "What it feels like to work with Mythos",
+"url": "https://www.oneusefulthing.org/p/what-it-feels-like-to-work-with-mythos",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "Claude Fable represents another big jump in AI"
+},
+"21250193": {
+"title": "E192 Corriger les erreurs fossilisées avec Yasmine d'I Learn French",
+"url": "https://www.youtube.com/watch?v=cKFwzGJiY-g",
+"source": "youtube",
+"channel": "innerFrench",
+"desc": "Quand on apprend une langue étrangère, faire des erreurs est inévitable — et même nécessaire. Mais il arrive que certaines de ces erreurs se « fossilisent » : notre cerveau les considère comme correctes et nous les répét"
+},
+"bb4b3f90": {
+"title": "E189 Pourquoi les Français ne vont plus au restaurant ?",
+"url": "https://www.youtube.com/watch?v=7RV9I8mnREw",
+"source": "youtube",
+"channel": "innerFrench",
+"desc": "La France est le pays des restaurants par excellence. Pourtant, la fréquentation baisse et le secteur traverse une crise. Hugo et Ingrid explorent ce phénomène. On commence par se plonger dans l'histoire avec Patrick Ram"
+},
+"0c9c52b1": {
+"title": "The Case for AI Systems Engineering",
+"url": "https://latent.space/p/aisys/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "A systems thinking approach to AI Engineering"
+},
+"ec5ad9b3": {
+"title": "⚡️Anthropic: Know Before You IPO — Tanay Jaipuria, Wing VC",
+"url": "https://www.youtube.com/watch?v=wX8nDtGIfYA",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "Anthropic reported $17B in quarterly revenue. What did it cost to get there? Tanay Jaipuria, a partner at Wing Venture Capital, opens the S-1 with swyx and explains how the picture changes when you count the compute spen"
+},
+"30aeafd6": {
+"title": "Most futuristic helmet ever!",
+"url": "https://www.youtube.com/shorts/PQYURWk9-w0",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "This motorcycle helmet puts GPS directions right in your field of vision, like something straight out of a video game! #AI #futuretech"
+},
+"f5a562cb": {
+"title": "The Most Important Task A PM Can Do",
+"url": "https://www.youtube.com/shorts/VsfzasDVzgQ",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "The best PMs should actually ignore their Jira backlog | Sherif Mansour (Head of Product and AI, Atlassian)"
+},
+"c203648e": {
+"title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+"url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide "
+},
+"52ce1e66": {
+"title": "The Surprising Muse Use Case",
+"url": "https://www.youtube.com/shorts/ivjraoHQb4o",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Muse's top use case is one nobody on the team saw coming | Mona Sarantakos (Head of Product, Muse)"
 }
 },
 "lr": 0.3,
