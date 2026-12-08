@@ -608,6 +608,111 @@
 "source": "youtube",
 "channel": "Lenny's Podcast",
 "desc": "Muse's top use case is one nobody on the team saw coming | Mona Sarantakos (Head of Product, Muse)"
+},
+"667412e9": {
+"title": "IELTS Academic Writing Task 1: Charts, Maps and Mixed Tasks for Band 8+",
+"url": "https://www.youtube.com/watch?v=j0X2Y5g1ZIo",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "Every IELTS Academic Writing Task 1 type in one lesson: charts and graphs, maps and mixed tasks, the overview, key-feature selection, report vocabulary and Band 8+ samples. Check your current band for free with the E2 IE"
+},
+"3259c8ef": {
+"title": "Get Instant IELTS AI Feedback with the Official E2 × IDP Mock Test",
+"url": "https://www.youtube.com/shorts/bgOP2nOhrXA",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "IELTS Test booked? Here is the fastest way to know if you are ready E2 and IDP, the IELTS co-owner, have built an AI-graded, full IELTS mock test. You can take the entire test covering all four skills on the exact same i"
+},
+"188c9200": {
+"title": "Finding a zero-day RCE in Zoom's custom video codec",
+"url": "https://mrbruh.com/zoom/",
+"source": "hackernews",
+"channel": "HN · 170分",
+"desc": ""
+},
+"726458d8": {
+"title": "Canada PR needs General Training",
+"url": "https://www.youtube.com/shorts/CaRKt02xH3o",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "Canadian PR with IELTS means General Training, not Academic. Confirm your specific route before booking, as requirements can change. #IELTS #CanadaPR #IELTSGeneralTraining"
+},
+"68158b43": {
+"title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+"url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti, 1:19:44 A single batch can contain five million identical tablets. For a personalized cell therapy, the entire batch is for one patient. How do"
+},
+"7748b228": {
+"title": "Real Steel in Real Life!",
+"url": "https://www.youtube.com/shorts/F3-3L9NtaeY",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Insta"
+},
+"df8d2371": {
+"title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+"url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and "
+},
+"c7acab19": {
+"title": "A web app for running live transcription through Cohere Transcribe 2",
+"url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for e"
+},
+"d5a094e4": {
+"title": "5 weather idioms every English learner should know",
+"url": "https://www.youtube.com/shorts/nvfhKqFPEiM",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "It's been absolutely brass monkeys lately! 🥶 Find out what this and 4 other essential British weather idioms mean."
+},
+"3b52b131": {
+"title": "Hisense smart TVs fingerprint what you watch every 2.7 seconds",
+"url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+"source": "hackernews",
+"channel": "HN · 64分",
+"desc": ""
+},
+"a698975d": {
+"title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+"url": "https://simonwillison.net/2026/Dec/7/llm/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, "
+},
+"362522ac": {
+"title": "OpenAI Security: Controlling Models is Now ‘Hell’",
+"url": "https://www.youtube.com/watch?v=_rtp1XzaP6Q",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "This video is hard to summarise. A cracked cipher, an OpenAI security warning, Gemini 4 Argon, RSI paper (co-authored by a who’s who of AI), Lab White House commitments, new hacks emerging, ‘deep personas’, biology Kaspa"
+},
+"040e945d": {
+"title": "5 British phrases that really mean no",
+"url": "https://www.youtube.com/shorts/3VfxSLlFBvM",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "Here’s how we Brits say no without actually saying it. 😏"
+},
+"3f81e16f": {
+"title": "LLM UI Smells & How to Avoid Them",
+"url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design t"
+},
+"bf723d1d": {
+"title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+"url": "https://www.youtube.com/watch?v=fJ9ikum0zaA",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "Artificial Analysis rebuilt its Intelligence Index around four equally weighted areas: coding, science, knowledge work, and general capability. Evaluations with private test sets or held-out answers now account for 60% o"
 }
 },
 "lr": 0.3,
