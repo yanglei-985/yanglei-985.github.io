@@ -713,6 +713,111 @@
 "source": "youtube",
 "channel": "Latent Space",
 "desc": "Artificial Analysis rebuilt its Intelligence Index around four equally weighted areas: coding, science, knowledge work, and general capability. Evaluations with private test sets or held-out answers now account for 60% o"
+},
+"53e04ceb": {
+"title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+"url": "https://getfrostbyte.dev/?via=hn",
+"source": "hackernews",
+"channel": "HN · 55分",
+"desc": ""
+},
+"231dc24d": {
+"title": "Quoting Anthropic",
+"url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to o"
+},
+"185081ad": {
+"title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+"url": "https://latent.space/p/apify/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the "
+},
+"2ffd16bd": {
+"title": "The Datasette JSON API (Datasette Advent Day 8)",
+"url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for "
+},
+"4f9a8e5b": {
+"title": "Ask HN: I'm burned out",
+"url": "https://news.ycombinator.com/item?id=50808749",
+"source": "hackernews",
+"channel": "HN · 817分",
+"desc": ""
+},
+"95b22fc4": {
+"title": "Why Is Everyone Hiring An FDE?",
+"url": "https://www.youtube.com/shorts/9RrGhiJ6XQc",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "The two reasons why forward deployed engineering is the fastest-growing role in tech | Jack Gaul (Founding Deployed Engineer at Serval)"
+},
+"f5cfad3b": {
+"title": "Copilot Fusion",
+"url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+"source": "hackernews",
+"channel": "HN · 195分",
+"desc": ""
+},
+"a3da4323": {
+"title": "Asked coding agents to record the problems while working, they recorded nothing",
+"url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+"source": "hackernews",
+"channel": "HN · 49分",
+"desc": ""
+},
+"5cf9d8fb": {
+"title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET",
+"url": "https://www.slcyber.io/research/nemesiis",
+"source": "hackernews",
+"channel": "HN · 53分",
+"desc": ""
+},
+"ea151cb4": {
+"title": "A.I. may threaten vital tool for digital security, NSA fears",
+"url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+"source": "hackernews",
+"channel": "HN · 50分",
+"desc": ""
+},
+"2f487438": {
+"title": "Earshot: speech to text that stays on your device",
+"url": "https://simonwillison.net/2026/Dec/8/earshot/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big"
+},
+"920ecf0b": {
+"title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+"url": "https://shahidhussain.com/projects/platen-reader/",
+"source": "hackernews",
+"channel": "HN · 48分",
+"desc": ""
+},
+"a48369cf": {
+"title": "Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite",
+"url": "https://news.ycombinator.com/item?id=50782864",
+"source": "hackernews",
+"channel": "HN · 91分",
+"desc": ""
+},
+"001852cf": {
+"title": "How To Build For Future Models",
+"url": "https://www.youtube.com/shorts/iYwlU_nVg-M",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "The \"60-20-20 rule\" for deciding how far ahead of the models you should be building | Tulsee Doshi (Head of Product, Gemini)"
+},
+"dca680ab": {
+"title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+"url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv."
 }
 },
 "lr": 0.3,
