@@ -818,6 +818,111 @@
 "source": "blog",
 "channel": "Latent Space",
 "desc": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv."
+},
+"07dcf33d": {
+"title": "Band 5 vs Band 9 IELTS Speaking: Same Question, Different Answers! #Shorts",
+"url": "https://www.youtube.com/shorts/hcBV562d_eE",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "5 ways to answer the same IELTS Speaking question, from Band 5 to Band 8+. The Band 9 answer uses what we call the PPF framework: Past, Present, and Future. That's because Band 9, students know the examiners don't just w"
+},
+"3167f1da": {
+"title": "Hear what our IELTS students say about E2Language",
+"url": "https://www.youtube.com/shorts/Ve43h3eKQDM",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "We've reached 2.8 million students at E2Language. Here's why our students picked up for the IELTS test preparation courses."
+},
+"845de329": {
+"title": "Quoting Claude Model 4",
+"url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore "
+},
+"182886cb": {
+"title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+"url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources: https://x.com/jurlycat/status/2129401253717533047 htt"
+},
+"f4a1c12f": {
+"title": "Honest review of the \"most realistic\" AI ever...",
+"url": "https://www.youtube.com/shorts/tFy9VPSs1Xw",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Insta"
+},
+"cd7214d7": {
+"title": "The Hardest FDE Skill Is Product Sense",
+"url": "https://www.youtube.com/shorts/wlxIqjlcIBo",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "The hardest part about forward-deployed engineering doesn't have anything to do with engineering | Jack Gaul (Founding Deployed Engineer at Serval)"
+},
+"34f0141f": {
+"title": "Sneaky AI Breakthroughs Everybody Missed",
+"url": "https://www.youtube.com/watch?v=Bf2pAcn394M",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "These are some of the coolest AI tools, experiments, and futuristic tech advancements that you probably haven't seen yet! In this episode, I'm diving into the AI breakthroughs that didn't make my usual Friday news videos"
+},
+"e7cd4c5c": {
+"title": ".NET Framework flaw lets unauthenticated attackers run code",
+"url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+"source": "hackernews",
+"channel": "HN · 252分",
+"desc": ""
+},
+"8db202a9": {
+"title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+"url": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "Apify paid developers over $2 million in October, four times what it paid a year earlier. What are people buying? Often it’s a small piece of software that does one job, like pulling event listings from Luma. At AI Engin"
+},
+"95426418": {
+"title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+"url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+"source": "hackernews",
+"channel": "HN · 183分",
+"desc": ""
+},
+"2b63d573": {
+"title": "Google AI Ultra plan in eligible coding agents",
+"url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+"source": "hackernews",
+"channel": "HN · 89分",
+"desc": ""
+},
+"889c1526": {
+"title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+"url": "https://github.com/riseandignite/minimail",
+"source": "hackernews",
+"channel": "HN · 53分",
+"desc": ""
+},
+"374cc3fb": {
+"title": "Opus 5.5: How Close Are We to Automated AI Research?",
+"url": "https://www.youtube.com/watch?v=R9momwXV9w4",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "Not only is Opus 5.5 out, pushing the frontier of AI, it also tells us much about what is going on inside the labs, as they both warn about, and promise, Recursive Self Improvement, aka automated AI research. I cover the"
+},
+"f9052cb3": {
+"title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+"url": "https://latent.space/p/multiply/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the eco"
+},
+"686ee408": {
+"title": "GPT 6 Astra, so good even OpenAI are worried",
+"url": "https://www.youtube.com/watch?v=Spuza-KwTJ4",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "Where to start? A new era of cost-efficient AI on a day benchmark-makers got humbled, traders got excited, and AI safety researchers got unnerved. From monitorability losing hold of GPT-6 Astra’s chains of thought to bre"
 }
 },
 "lr": 0.3,
