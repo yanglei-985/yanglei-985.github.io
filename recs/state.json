@@ -923,6 +923,111 @@
 "source": "youtube",
 "channel": "AI Explained",
 "desc": "Where to start? A new era of cost-efficient AI on a day benchmark-makers got humbled, traders got excited, and AI safety researchers got unnerved. From monitorability losing hold of GPT-6 Astra’s chains of thought to bre"
+},
+"c1565991": {
+"title": "Band 6 vs Band 9 IELTS Speaking 🎯 Master the PPF framework!",
+"url": "https://www.youtube.com/shorts/jKCWLlTrNJc",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "Band 6 vs Band 9 IELTS Speaking answers to the same question. The Band 6 answer uses “good” three times in two sentences. The Band 9 answer never repeats a single word. But that’s not why it scores higher. It scores high"
+},
+"8daceb6e": {
+"title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+"url": "https://twitter.com/echinaceous/status/2130878499208724658",
+"source": "hackernews",
+"channel": "HN · 255分",
+"desc": ""
+},
+"61281b7f": {
+"title": "sqlite-utils 4.3",
+"url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using "
+},
+"b3be4df4": {
+"title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+"url": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "If 100 coding agents try to build the same app, how do you pick a winner? A compiler can tell you which versions build. Which one gets a paying customer? Lovable cofounder and CTO Fabian Hedin joins Latent Space and Scot"
+},
+"29bcd9eb": {
+"title": "Visualizing code helps a lot",
+"url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+"source": "hackernews",
+"channel": "HN · 282分",
+"desc": ""
+},
+"b62a360f": {
+"title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+"url": "https://latent.space/p/lovable/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fab"
+},
+"6ace0ccc": {
+"title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+"url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.com/sc"
+},
+"71ceedd9": {
+"title": "Paradigm shift in software engineering – optimizing without learning a language",
+"url": "https://blog.trylle.com/paradigm-shift-cleverlang",
+"source": "hackernews",
+"channel": "HN · 48分",
+"desc": ""
+},
+"8e44a0d1": {
+"title": "How to sound more natural in English",
+"url": "https://www.youtube.com/shorts/iQJjHttd4Kc",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "\"I am very tired.\" Spoiler: nobody actually says this! Find out what Brits say instead, plus 4 more phrases to stop you sounding like a walking textbook."
+},
+"1ac9a811": {
+"title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+"url": "https://news.ycombinator.com/item?id=50840628",
+"source": "hackernews",
+"channel": "HN · 77分",
+"desc": ""
+},
+"f2b21502": {
+"title": "Airband: Keep AirPods in 48 kHz Stereo HFP while the microphone is active",
+"url": "https://tangled.org/kaeden.codes/airband",
+"source": "hackernews",
+"channel": "HN · 45分",
+"desc": ""
+},
+"50a0b1f5": {
+"title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+"url": "https://latent.space/p/decision-models-security/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones."
+},
+"fda1e620": {
+"title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+"url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge base"
+},
+"f901145f": {
+"title": "5 everyday phrases that make you sound advanced",
+"url": "https://www.youtube.com/shorts/9Rjqe84zSAQ",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "You can say that again! Here are 5 everyday phrases that make you sound properly C1."
+},
+"d256b729": {
+"title": "I've never seen a drone do this...",
+"url": "https://www.youtube.com/shorts/BWpsNrkt6Z4",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "This shape-shifting drone can bend, bounce off walls, and squeeze through spaces other drones could never fit through! #ai #futuretech #artificialintelligence"
 }
 },
 "lr": 0.3,
