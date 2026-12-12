@@ -1028,6 +1028,111 @@
 "source": "youtube",
 "channel": "Matt Wolfe",
 "desc": "This shape-shifting drone can bend, bounce off walls, and squeeze through spaces other drones could never fit through! #ai #futuretech #artificialintelligence"
+},
+"7c114acb": {
+"title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+"url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case."
+},
+"6cb1821c": {
+"title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+"url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLi"
+},
+"a330a1c8": {
+"title": "datasette-graphql 3.2a0",
+"url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated i"
+},
+"5e7a3f4e": {
+"title": "AI News: 5 Things That Blew My Mind This Week",
+"url": "https://www.youtube.com/watch?v=4jnAd8OTUCg",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Hire your own team of agents with Hyperagent for free here: https://hyperagent.com/login?utm_source=youtube&utm_medium=influencer&utm_campaign=MATT Google's NanoBanana 3 and Midjourney V9 are here, and I'm putting both n"
+},
+"af185212": {
+"title": "This is blowing my mind (GPT-6.3 Astra)",
+"url": "https://www.youtube.com/shorts/-HajZWdnZ-s",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Insta"
+},
+"1c16b84e": {
+"title": "How FDEs Avoid Feature Bloat",
+"url": "https://www.youtube.com/shorts/ZiRbNb7coWA",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "A forward deployed engineer's favorite word is \"No\" | Jack Gaul (Founding Deployed Engineer at Serval)"
+},
+"693dacc3": {
+"title": "[AINews] TRACE Act tracks Open Weights Downloads",
+"url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them."
+},
+"40a09399": {
+"title": "GPT-6.3 Astra",
+"url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neo"
+},
+"33a8561e": {
+"title": "Understanding your code matters more then ever",
+"url": "https://wasp.sh/blog/2026/12/03/should-you-read-ai-code",
+"source": "hackernews",
+"channel": "HN · 44分",
+"desc": ""
+},
+"690892ed": {
+"title": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
+"url": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec",
+"source": "hackernews",
+"channel": "HN · 125分",
+"desc": ""
+},
+"07052bea": {
+"title": "Managing Ubuntu Desktops \"As Code\"",
+"url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+"source": "hackernews",
+"channel": "HN · 45分",
+"desc": ""
+},
+"67ac391e": {
+"title": "Toaster – Turns whatever’s playing into live Strudel code",
+"url": "https://toaster.locust.lol",
+"source": "hackernews",
+"channel": "HN · 170分",
+"desc": ""
+},
+"222e550e": {
+"title": "These Headphones Can Hear Your Silent Thoughts",
+"url": "https://www.youtube.com/shorts/XLluTk3LyKY",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Insta"
+},
+"cd768d87": {
+"title": "E198 Pourquoi regardons-nous ailleurs ?",
+"url": "https://www.youtube.com/watch?v=N1eYmYiNXYo",
+"source": "youtube",
+"channel": "innerFrench",
+"desc": "Cet été, la France a connu des incendies dévastateurs et des canicules à répétition. Le changement climatique n'a jamais semblé aussi concret, aussi proche. Et pourtant, malgré l'ampleur de la catastrophe en cours, la pl"
+},
+"717e6507": {
+"title": "Why Muse Has Jolly",
+"url": "https://www.youtube.com/shorts/lTOV04EGkOA",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "The story behind Muse's iconic character, Jolly | Mona Sarantakos (Head of Product, Muse)"
 }
 },
 "lr": 0.3,
