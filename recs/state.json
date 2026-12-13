@@ -1133,6 +1133,111 @@
 "source": "youtube",
 "channel": "Lenny's Podcast",
 "desc": "The story behind Muse's iconic character, Jolly | Mona Sarantakos (Head of Product, Muse)"
+},
+"53c7ddeb": {
+"title": "datasette-auth-atproto 0.1",
+"url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protoc"
+},
+"0f44619c": {
+"title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+"url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with B"
+},
+"58d2438c": {
+"title": "If you score over 70% (17/25) on this grammar test, your English is OUTSTANDING!",
+"url": "https://www.youtube.com/watch?v=jOZ3ySY60a0",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "This English grammar test contains 25 questions with explanations and justifications, from easy to difficult. Find out how well you follow the most common grammar rules. *Download The 35 Common Mistakes Ebook (FREE!)* _h"
+},
+"5889fb35": {
+"title": "Show HN: No Slop UI",
+"url": "https://no-slop-ui.dev/",
+"source": "hackernews",
+"channel": "HN · 169分",
+"desc": ""
+},
+"b9f27698": {
+"title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+"url": "https://news.ycombinator.com/item?id=50859956",
+"source": "hackernews",
+"channel": "HN · 99分",
+"desc": ""
+},
+"0424d04a": {
+"title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+"url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for cr"
+},
+"4151c94d": {
+"title": "Do NOT say THESE LETTERS if you want to speak British English",
+"url": "https://www.youtube.com/watch?v=peYCYyBPF7w",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "🎯 What's your English level? Take my free 5-minute level test and find out 👉 https://bit.ly/EnglishLevelTest12 📘 FREE B1–C2 English ebook: 125 pages of grammar, vocabulary and pronunciation, plus a study plan for your le"
+},
+"42be666d": {
+"title": "[AINews] Nano Banana 3: Editability is All You Need",
+"url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop"
+},
+"5c3cc813": {
+"title": "Coding is solved: Now what do we do? | Simon Willison",
+"url": "https://www.youtube.com/watch?v=izuAcwXLDso",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Simon Willison’s first visit to the podcast was a crowd favorite, and now he’s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than "
+},
+"9e922aab": {
+"title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+"url": "https://www.youtube.com/watch?v=lCtMq8jegvo",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how sma"
+},
+"c59e3cd6": {
+"title": "The Proof in the Code",
+"url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+"source": "hackernews",
+"channel": "HN · 42分",
+"desc": ""
+},
+"ac4ab569": {
+"title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+"url": "https://latent.space/p/time-travel/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast."
+},
+"64e63522": {
+"title": "E196 En France, le nucléaire à tout prix ?",
+"url": "https://www.youtube.com/watch?v=Kfe6t4CEQfU",
+"source": "youtube",
+"channel": "innerFrench",
+"desc": "La France est l'un des pays au monde produisant le plus d'électricité grâce aux centrales nucléaires. Cela découle d'une volonté historique d'indépendance énergétique, l'Hexagone ne disposant pas de ressources fossiles t"
+},
+"988369d0": {
+"title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+"url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work."
+},
+"5c58c1fa": {
+"title": "Management as AI superpower",
+"url": "https://www.oneusefulthing.org/p/management-as-ai-superpower",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "Thriving in a world of agents"
 }
 },
 "lr": 0.3,
