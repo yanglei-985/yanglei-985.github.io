@@ -1238,6 +1238,111 @@
 "source": "blog",
 "channel": "One Useful Thing",
 "desc": "Thriving in a world of agents"
+},
+"b9964e96": {
+"title": "Ask HN: Has anyone written a complex software system with Claude?",
+"url": "https://news.ycombinator.com/item?id=50876719",
+"source": "hackernews",
+"channel": "HN · 43分",
+"desc": ""
+},
+"449e0d3d": {
+"title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+"url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+"source": "hackernews",
+"channel": "HN · 612分",
+"desc": ""
+},
+"f2e3739d": {
+"title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+"url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'l"
+},
+"b0e8a6da": {
+"title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+"url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web "
+},
+"f1234f2b": {
+"title": "⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang",
+"url": "https://www.youtube.com/watch?v=c6005rsvdAg",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "A startup lands a $3M order from an AI lab in two weeks. Multiply by 26 and you get $78M. What would convince you the lab will come back 25 more times? Jessy Huang (@goodhartproof) has a theory about Silicon Valley. Foun"
+},
+"faee8d1d": {
+"title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+"url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper: https://www.youtube.co"
+},
+"af677856": {
+"title": "Self driving car that’s half the price of Tesla?!",
+"url": "https://www.youtube.com/shorts/z3k6g6RjQ9g",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Insta"
+},
+"c5e10cdc": {
+"title": "A grounding conversation on what AI is not changing | Jeff Patton",
+"url": "https://www.youtube.com/watch?v=asPA1ke_c8c",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Jeff Patton is the author of User Story Mapping, one of the most influential books in product management. Jeff has been coaching product teams for over 20 years, from the earliest days of Agile, and, unlike most guests, "
+},
+"f06e1ff2": {
+"title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+"url": "https://www.air.security/blog-posts/ai-hulud",
+"source": "hackernews",
+"channel": "HN · 98分",
+"desc": ""
+},
+"89cd8ccf": {
+"title": "How to say something is really important",
+"url": "https://www.youtube.com/shorts/UBjGvFLS9uY",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "If something is REALLY important, 'important' won't cut it. Here are 5 alternatives, from formal to informal."
+},
+"cf547986": {
+"title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+"url": "https://lasergrid.app/?from=rd-hn2",
+"source": "hackernews",
+"channel": "HN · 90分",
+"desc": ""
+},
+"cd9a8dd5": {
+"title": "datasette-llama-server 0.1a0",
+"url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variatio"
+},
+"615f32ae": {
+"title": "datasette 1.0a48",
+"url": "https://simonwillison.net/2026/Dec/9/datasette/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo i"
+},
+"56ea7c97": {
+"title": "The Organizational AI Gap",
+"url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "Single-player AIs in a multiplayer world"
+},
+"4c265c94": {
+"title": "We know who will REALLY be using this (Not AI)",
+"url": "https://www.youtube.com/shorts/u1ozwejEwBo",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "I've never seen a robot look THIS realistic before... #AI #futuretech"
 }
 },
 "lr": 0.3,
