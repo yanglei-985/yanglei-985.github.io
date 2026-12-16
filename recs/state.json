@@ -1448,6 +1448,111 @@
 "source": "blog",
 "channel": "One Useful Thing",
 "desc": "If you go to your favorite social media site, you will find it full of posts that start to look suspiciously similar to each other:"
+},
+"b6f5b716": {
+"title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+"url": "https://www.youtube.com/watch?v=RCHv_id4yJU",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, point"
+},
+"c12e2675": {
+"title": "ChatGPT: Chat, Work and Codex now share usage limits",
+"url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+"source": "hackernews",
+"channel": "HN · 150分",
+"desc": ""
+},
+"d7e7fdc8": {
+"title": "Browser in the Agent API",
+"url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+"source": "hackernews",
+"channel": "HN · 91分",
+"desc": ""
+},
+"a86c8c3d": {
+"title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+"url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back"
+},
+"20e4a807": {
+"title": "datasette-agent-sandbox-sprites 0.1a0",
+"url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: dataset"
+},
+"ae23f643": {
+"title": "datasette-agent-sandbox 0.1a0",
+"url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette"
+},
+"9286a757": {
+"title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+"url": "https://news.ycombinator.com/item?id=50903238",
+"source": "hackernews",
+"channel": "HN · 42分",
+"desc": ""
+},
+"da455a43": {
+"title": "New AI model made for your PHONE (no WiFi needed!)",
+"url": "https://www.youtube.com/shorts/arDChGn9LJI",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Insta"
+},
+"02f9f713": {
+"title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+"url": "https://news.ycombinator.com/item?id=50905886",
+"source": "hackernews",
+"channel": "HN · 123分",
+"desc": ""
+},
+"44e7de55": {
+"title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+"url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?"
+},
+"77574580": {
+"title": "Ask HN: What IDE are you using?",
+"url": "https://news.ycombinator.com/item?id=50883318",
+"source": "hackernews",
+"channel": "HN · 63分",
+"desc": ""
+},
+"d7d04417": {
+"title": "Show HN: QR Torture Lab – 112 simulated QR code stress tests",
+"url": "https://threedollarqrcode.com/qr-print-lab/",
+"source": "hackernews",
+"channel": "HN · 52分",
+"desc": ""
+},
+"40e6be3a": {
+"title": "E191 S'ennuyer au travail, le secret du bonheur ?",
+"url": "https://www.youtube.com/watch?v=nMw-ajbpHhs",
+"source": "youtube",
+"channel": "innerFrench",
+"desc": "Comptable, plombier, électricien... Des métiers autrefois peu valorisés deviennent désirables parce qu'ils sont considérés comme « ennuyeux ». Comment cette nouvelle tendance s'est-elle mise en place ? Dans cet épisode, "
+},
+"e4944b5d": {
+"title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+"url": "https://latent.space/p/harbor/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har..."
+},
+"7016ac87": {
+"title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+"url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the u"
 }
 },
 "lr": 0.3,
