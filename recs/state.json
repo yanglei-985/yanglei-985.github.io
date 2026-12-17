@@ -1553,6 +1553,111 @@
 "source": "blog",
 "channel": "Simon Willison",
 "desc": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the u"
+},
+"00f134cf": {
+"title": "ChatGPT Just Changed How I Use My Computer",
+"url": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Skydive actually blew me away. Join my free newsletter: https://futuretools.io/ Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/"
+},
+"d7ea712c": {
+"title": "Brits add an R sound that isn't even there",
+"url": "https://www.youtube.com/shorts/f4gPGnikr0w",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "How good are your listening skills? 👂 See if you can spot the intrusive /r/ in all 4 sentences, then tell me your score!"
+},
+"800a7211": {
+"title": "datasette 1.0a49",
+"url": "https://simonwillison.net/2026/Dec/16/datasette/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another "
+},
+"372f8536": {
+"title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+"url": "https://www.youtube.com/watch?v=2AP6Cdi0Csk",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, "
+},
+"ed80c3d2": {
+"title": "Let's See What AI Can Do Today",
+"url": "https://www.youtube.com/watch?v=QOscc5DLlRQ",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Come hang out while I explore the world of AI in real time. We'll test new AI tools, react to the latest news, watch videos, explore weird experiments, build cool stuff, and go down whatever rabbit holes we stumble acros"
+},
+"dd5774e8": {
+"title": "Show HN: I'm 80 and built a wisdom playground with AI",
+"url": "https://wisdomtable.ai/",
+"source": "hackernews",
+"channel": "HN · 136分",
+"desc": ""
+},
+"9673341f": {
+"title": "PMs Should Be Like Doctors Not Waiters",
+"url": "https://www.youtube.com/shorts/2rtLhXSkILo",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Jeff Patton (Author of User Story Mapping) explains why the best PMs act like doctors, not waiters."
+},
+"cbe3960f": {
+"title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+"url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664 htt"
+},
+"a2a0cf05": {
+"title": "Windows 11 dropping Legacy BIOS boot code, ending unsupported PC bypasses",
+"url": "https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases",
+"source": "hackernews",
+"channel": "HN · 44分",
+"desc": ""
+},
+"5e3cbf83": {
+"title": "Datasette Enrichments (Datasette Advent Day 16)",
+"url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest rele"
+},
+"dc2e3c6f": {
+"title": "xkcd 3338: Internet Friends",
+"url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms"
+},
+"68fdb38b": {
+"title": "English Level Test: B1, B2, C1, C2 Level (12 Questions Only)",
+"url": "https://www.youtube.com/watch?v=GE8qKjV2fpU",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "🎯 What's your English level? Take my free 5-minute level test and find out 👉 https://bit.ly/EnglishLevelTest12 📘 FREE B1–C2 English ebook: 125 pages of grammar, vocabulary and pronunciation, plus a study plan for your le"
+},
+"5d1e1b3c": {
+"title": "DeepMind’s New AI Just Changed The AI Race",
+"url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Separable "
+},
+"69558c78": {
+"title": "⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital",
+"url": "https://www.youtube.com/watch?v=FE8To1gW1Jw",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "Divyansh Agrawal compiled a RISC-V CPU into Qwen. https://x.com/divagr1925/status/2115394340357116169 https://divagr.com/blog/qwenputer Vixhal Baraiya built a filesystem in the weights. BabyAGI creator Yohei Nakajima saw"
+},
+"c425cccc": {
+"title": "datasette-llama-server-mac 1.1.1a0",
+"url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and ha"
 }
 },
 "lr": 0.3,
