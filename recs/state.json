@@ -1658,6 +1658,111 @@
 "source": "blog",
 "channel": "Simon Willison",
 "desc": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and ha"
+},
+"60b91a20": {
+"title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+"url": "https://www.youtube.com/watch?v=SX1e13JPYvA",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "LangChain built a coding agent and a sales agent. Now the team is debating whether to merge them. How many agents does one company actually need? Harrison Chase and Julia Schottenstein join swyx and Vibhu to walk through"
+},
+"63ece96d": {
+"title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+"url": "https://latent.space/p/langchain-agents/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A "
+},
+"a180778a": {
+"title": "3 ChatGPT \"Skydive\" Tricks You Need to Try!",
+"url": "https://www.youtube.com/shorts/gPHHwIfr_7Y",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Insta"
+},
+"1f734266": {
+"title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+"url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articl"
+},
+"2e73019e": {
+"title": "What's A Third-World Product Culture?",
+"url": "https://www.youtube.com/shorts/zVh1oO0nC2M",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Most PM career advice solves \"first-world\" product problems. Jeff Patton (Author of User Story Mapping) explains what most product managers are actually up against."
+},
+"7c72fe1f": {
+"title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+"url": "https://openii.gs/",
+"source": "hackernews",
+"channel": "HN · 50分",
+"desc": ""
+},
+"5f7b891e": {
+"title": "UK mountains in the Grand Canyon",
+"url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mou"
+},
+"a1d9c05a": {
+"title": "Quoting Gilad Edelman",
+"url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, th"
+},
+"d762f5a3": {
+"title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+"url": "https://latent.space/p/dyno/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, "
+},
+"79b08d84": {
+"title": "re2-pyodide v1.1.20261208",
+"url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) w"
+},
+"7bed7a06": {
+"title": "Master ALL 4 Past Tenses in 10 Minutes!",
+"url": "https://www.youtube.com/watch?v=yGbFTCCHLjI",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "🎯 What's your English level? Take my free 5-minute level test and find out 👉 https://bit.ly/EnglishLevelTest12 📘 FREE B1–C2 English ebook: 125 pages of grammar, vocabulary and pronunciation, plus a study plan for your le"
+},
+"f28a4d84": {
+"title": "AI Can Do Everything…Except This",
+"url": "https://www.youtube.com/watch?v=x7iwI6WfWS0",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "After finishing this song, it took me 3 months to gather the courage to stand in front of the camera to record it. Hope you Fellow Scholars enjoy it! Thank you so much for the amazing musicians for their help! - Vocals: "
+},
+"2e94db4b": {
+"title": "Co-Existence and the End of Co-Intelligence",
+"url": "https://www.oneusefulthing.org/p/co-existence-and-the-end-of-co-intelligence",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "Also: how pitch a book to an AI!"
+},
+"3de8b62c": {
+"title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+"url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collabo"
+},
+"d49c15d8": {
+"title": "Fable 5 vs GPT 5.6 Sol: The Early Results",
+"url": "https://www.youtube.com/watch?v=y24lF1q4SFY",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "Fable 5 (newly re-released) vs GPT 5.6 Sol, what comparisons can we unearth? Plus, Sonnet 5, a 5% equity seizure by US Govt, the ‘largest heist’, Beetlejuice and more… Exclusive Vids in AI Insiders ($9!): https://www.pat"
 }
 },
 "lr": 0.3,
