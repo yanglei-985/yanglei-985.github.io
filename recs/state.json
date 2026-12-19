@@ -1763,6 +1763,111 @@
 "source": "youtube",
 "channel": "AI Explained",
 "desc": "Fable 5 (newly re-released) vs GPT 5.6 Sol, what comparisons can we unearth? Plus, Sonnet 5, a 5% equity seizure by US Govt, the ‘largest heist’, Beetlejuice and more… Exclusive Vids in AI Insiders ($9!): https://www.pat"
+},
+"0db664da": {
+"title": "Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes",
+"url": "https://www.youtube.com/watch?v=5AC_gIAjrtg",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later and with $7.8B ARR for 2027, the problem remains evergreen: How do you organize a team's c"
+},
+"dd9cd08f": {
+"title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+"url": "https://latent.space/p/ainews-claude-conjectures/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7."
+},
+"d79c00eb": {
+"title": "AI News: We Got A Flood of New AI This Week!",
+"url": "https://www.youtube.com/watch?v=shv234jzvXY",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Here's the AI News you probably missed this week. Sign up and get free credits to try @GensparkProduct Media Studio here: https://www.genspark.ai/?utm_source=yt&utm_campaign=mattwolfe05 Discover More: 🛠️ Explore AI Tools"
+},
+"4ec88840": {
+"title": "llm-openai-via-codex 0.1a1",
+"url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing"
+},
+"0e49bc50": {
+"title": "datasette-import-from-url 0.1a1",
+"url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette"
+},
+"a71ae02f": {
+"title": "New versions of CockroachDB are going to be closed source",
+"url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+"source": "hackernews",
+"channel": "HN · 214分",
+"desc": ""
+},
+"73a9a98f": {
+"title": "The Best User Feedback Is On X",
+"url": "https://www.youtube.com/shorts/EjmTeMiDHXQ",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Why the Google team actively listens to harsh feedback on X | Melvin Johnson (Gemini Post-training lead)"
+},
+"b0c4d372": {
+"title": "Ask HN: What is the point of LICENCE in the AI age?",
+"url": "https://news.ycombinator.com/item?id=50954030",
+"source": "hackernews",
+"channel": "HN · 147分",
+"desc": ""
+},
+"7f4b9a22": {
+"title": "LEARN 400 adjectives and synonyms & PRONOUNCE in 40 minutes",
+"url": "https://www.youtube.com/watch?v=YsnQEsyhdsQ",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "🇬🇧 50% off my British Accent Bootcamp 👉 https://bit.ly/5day-ba-yt 🎓 My English courses (Use 'YOUTUBE15' to save 15%) - https://englishwithlucy.com/courses/ 🎯 Find out your English level with my level test - https://bit.l"
+},
+"d7d574e6": {
+"title": "Formally Verifying Signal's Security at the Machine-Code Level",
+"url": "https://arxiv.org/abs/2612.26424",
+"source": "hackernews",
+"channel": "HN · 193分",
+"desc": ""
+},
+"4d8984ea": {
+"title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+"url": "https://whiteboard.build/",
+"source": "hackernews",
+"channel": "HN · 61分",
+"desc": ""
+},
+"d287198b": {
+"title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+"url": "https://latent.space/p/databricks-unity-ontology/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents."
+},
+"f24e189c": {
+"title": "E194 Élections 2026 : qui dirige les villes françaises ?",
+"url": "https://www.youtube.com/watch?v=CJXjqdL2s84",
+"source": "youtube",
+"channel": "innerFrench",
+"desc": "Les élections municipales viennent de se terminer. Premier tour le 15 mars, second tour le 22 mars. Partout en France, les habitants ont choisi les personnes qui vont diriger leurs villes pour les six prochaines années. "
+},
+"11374126": {
+"title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+"url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck."
+},
+"59625762": {
+"title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+"url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Data"
 }
 },
 "lr": 0.3,
