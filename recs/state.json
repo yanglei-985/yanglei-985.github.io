@@ -1868,6 +1868,111 @@
 "source": "blog",
 "channel": "Simon Willison",
 "desc": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Data"
+},
+"80ee32ab": {
+"title": "Google releases an open-source tool that reduces coding agent token usage",
+"url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+"source": "hackernews",
+"channel": "HN · 98分",
+"desc": ""
+},
+"a4808889": {
+"title": "This video actually fooled me…",
+"url": "https://www.youtube.com/shorts/xgPeFszRqwY",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Insta"
+},
+"2d546ac2": {
+"title": "Muse Video 2",
+"url": "https://dev.meta.ai/models/muse-video",
+"source": "hackernews",
+"channel": "HN · 115分",
+"desc": ""
+},
+"80194499": {
+"title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+"url": "https://news.ycombinator.com/item?id=50968353",
+"source": "hackernews",
+"channel": "HN · 1063分",
+"desc": ""
+},
+"e2bee0d5": {
+"title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+"url": "https://news.ycombinator.com/item?id=50962809",
+"source": "hackernews",
+"channel": "HN · 1091分",
+"desc": ""
+},
+"6c72da9f": {
+"title": "datasette-open-data-search 0.1a0",
+"url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette"
+},
+"add61084": {
+"title": "What code looks like when you're blind",
+"url": "https://quin.fyi/posts/what-code-looks-like.html",
+"source": "hackernews",
+"channel": "HN · 201分",
+"desc": ""
+},
+"da1263d1": {
+"title": "Why You Can't Stop Shipping AI Slop",
+"url": "https://www.youtube.com/shorts/9eHF1QqbN1A",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "What B.F. Skinner's famous pigeon experiment reveals about why people can't stop shipping AI slop | Jeff Patton (Author of User Story Mapping)"
+},
+"c49f1f2e": {
+"title": "The little words that make you sound more natural",
+"url": "https://www.youtube.com/shorts/ocJYOI9iVd0",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "Here are 4 little phrases that soften almost anything you say."
+},
+"1c056c28": {
+"title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+"url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the vid"
+},
+"616a2c53": {
+"title": "Quoting Maciej Cegłowski",
+"url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded"
+},
+"39f74a7e": {
+"title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+"url": "https://latent.space/p/ainews-gpt-live-1-2/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days."
+},
+"409ac2d5": {
+"title": "E193 Alexandre Dumas, l'inventeur du héros à la française",
+"url": "https://www.youtube.com/watch?v=tgUrsiKi0sM",
+"source": "youtube",
+"channel": "innerFrench",
+"desc": "Tout le monde connaît les Trois mousquetaires et le Comte de Monte-Cristo, même sans avoir lu les romans. Ces histoires font partie de l'imaginaire collectif, bien au-delà des frontières de la France. Elles ont été adapt"
+},
+"d6b8b048": {
+"title": "OpenAI's New Breakthrough Is... Utter Chaos",
+"url": "https://www.youtube.com/watch?v=gl2U4fGTr6g",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://www.kitp.ucsb.edu/sites/default/files/YM_working_group.pdf https://openai.com/index/building-scie"
+},
+"41992b38": {
+"title": "Is Software Over?",
+"url": "https://www.youtube.com/watch?v=vug73goPJaM",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The papers and sources are available here: MirrorCode: https://arxiv.org/abs/2606.30182 REMEND: https://huggingface.co/udiboy1209/REME"
 }
 },
 "lr": 0.3,
