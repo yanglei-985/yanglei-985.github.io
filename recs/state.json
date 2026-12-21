@@ -1973,6 +1973,111 @@
 "source": "youtube",
 "channel": "Two Minute Papers",
 "desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The papers and sources are available here: MirrorCode: https://arxiv.org/abs/2606.30182 REMEND: https://huggingface.co/udiboy1209/REME"
+},
+"59c2fc46": {
+"title": "Finding a zero-day RCE in Zoom's custom video codec",
+"url": "https://mrbruh.com/zoom/#exploitation",
+"source": "hackernews",
+"channel": "HN · 42分",
+"desc": ""
+},
+"c2c50aac": {
+"title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+"url": "https://github.com/gianklug/esp-dect",
+"source": "hackernews",
+"channel": "HN · 150分",
+"desc": ""
+},
+"f75199a6": {
+"title": "How Google Trains Their Models On Design",
+"url": "https://www.youtube.com/shorts/x8KhPIN4RrA",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "How Google teaches their models to have taste | Melvin Johnson (Gemini Post-Training Lead)"
+},
+"d86c2dac": {
+"title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+"url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, "
+},
+"0e490c46": {
+"title": "The reconstructed Simula 1986 standard is now available",
+"url": "https://news.ycombinator.com/item?id=50929628",
+"source": "hackernews",
+"channel": "HN · 165分",
+"desc": ""
+},
+"c095d03d": {
+"title": "What if the genie helped us experience beauty in code?",
+"url": "https://newsletter.kentbeck.com/p/human-need-beauty",
+"source": "hackernews",
+"channel": "HN · 60分",
+"desc": ""
+},
+"31aabee3": {
+"title": "ijson-pyodide 3.6.0.post1",
+"url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until "
+},
+"c0dd880f": {
+"title": "datasette-unsafe-root-for-all 0.1a0",
+"url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself"
+},
+"98b06383": {
+"title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+"url": "https://latent.space/p/atlassian/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue..."
+},
+"75bb9cc9": {
+"title": "Top 5 AI Software Development Trends of 2026",
+"url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!"
+},
+"56323395": {
+"title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+"url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners."
+},
+"3dc9286f": {
+"title": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
+"url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "GPT 6.2 Astra is OpenAI’s best model, so for each of the last 4 years this would have been the only headline. But now Gemini is catching up fast, with 4 Carbon and Neon, and Anthropic are IPO-ing after promising imminent"
+},
+"5fa29ef7": {
+"title": "Fable 5.2: The Self-Improvement Loop Keeps Loopin’ … (plus Gemini Carbon)",
+"url": "https://www.youtube.com/watch?v=583ThJIqQ7k",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "I’ve read the full Fable 5.2 report at 264 pages, the 30 page METR RSI report, and tested Gemini Carbon and Fable 5.2 hundreds of times. There’s too much to cover in one video, but let’s explore everything from how fast "
+},
+"06e205ac": {
+"title": "AI Labs Warn Race Makes Breach ‘Inevitable’",
+"url": "https://www.youtube.com/watch?v=C4Sq3Rot8FU",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "In the week that software got reverse engineered, Sam Altman warned 6.1 Astra ‘tipped toward [breach risk], and Muse Wonder showed the race isn’t slowing, I try to step back and show where it is all going, on current tre"
+},
+"e4ab84a8": {
+"title": "GPT-6 Goes Rogue? The HuggingFace Incident, Sans Hype",
+"url": "https://www.youtube.com/watch?v=wzY2fV4Mp3U",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "An unreleased internal OpenAI model, very likely to be called GPT-6, was able to autonomously break out of its sandbox AND break into HuggingFace, just to score higher on a benchmark prompt. This video has the details yo"
 }
 },
 "lr": 0.3,
