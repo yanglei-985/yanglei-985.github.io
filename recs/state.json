@@ -2078,6 +2078,111 @@
 "source": "youtube",
 "channel": "AI Explained",
 "desc": "An unreleased internal OpenAI model, very likely to be called GPT-6, was able to autonomously break out of its sandbox AND break into HuggingFace, just to score higher on a benchmark prompt. This video has the details yo"
+},
+"c624f385": {
+"title": "Claude 5.6 Is Here! Let's Test It Live",
+"url": "https://www.youtube.com/watch?v=e_MSUMAZ3B0",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Come hang out while I explore the world of AI in real time. We'll test new AI tools, react to the latest news, watch videos, explore weird experiments, build cool stuff, and go down whatever rabbit holes we stumble acros"
+},
+"23a74462": {
+"title": "Anthropic to block Claude from being used to pretrain new AI models",
+"url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+"source": "hackernews",
+"channel": "HN · 564分",
+"desc": ""
+},
+"bbe03a00": {
+"title": "Quoting Artificial Analysis",
+"url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scor"
+},
+"b0f73870": {
+"title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+"url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards."
+},
+"43fee926": {
+"title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+"url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capab"
+},
+"c78cf4d2": {
+"title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+"url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+"source": "hackernews",
+"channel": "HN · 46分",
+"desc": ""
+},
+"7ad90432": {
+"title": "Ask HN: So, where is all the improvement?",
+"url": "https://news.ycombinator.com/item?id=50993690",
+"source": "hackernews",
+"channel": "HN · 296分",
+"desc": ""
+},
+"c015e540": {
+"title": "Robot Bird Flies Right Out of the Water!",
+"url": "https://www.youtube.com/shorts/kvvBeUA2fDU",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Insta"
+},
+"746c774c": {
+"title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+"url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+"source": "hackernews",
+"channel": "HN · 190分",
+"desc": ""
+},
+"7ad41094": {
+"title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+"url": "https://news.ycombinator.com/item?id=50983558",
+"source": "hackernews",
+"channel": "HN · 119分",
+"desc": ""
+},
+"8a9b27cd": {
+"title": "Datasette Files (Datasette Advent Day 21)",
+"url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like"
+},
+"fe0eecae": {
+"title": "How Post-Training Actually Works",
+"url": "https://www.youtube.com/shorts/VbF00nrg1s8",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "An 80-second explanation of AI post-training | Melvin Johnson (Gemini Post-Training Lead"
+},
+"c0a3bae7": {
+"title": "Three Years from GPT-3 to Gemini 3",
+"url": "https://www.oneusefulthing.org/p/three-years-from-gpt-3-to-gemini",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "From chatbots to agents"
+},
+"d2fa2b37": {
+"title": "The Dot and the Swarm",
+"url": "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "Benefitting from the Bitter Lesson"
+},
+"03ac7856": {
+"title": "The small words that make you sound British",
+"url": "https://www.youtube.com/shorts/zyNJVtjbYsw",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "Quite, a little, sort of, kind of... 😌 The small words that make British English so polite."
 }
 },
 "lr": 0.3,
