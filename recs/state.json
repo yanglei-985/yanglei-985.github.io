@@ -2183,6 +2183,111 @@
 "source": "youtube",
 "channel": "English with Lucy",
 "desc": "Quite, a little, sort of, kind of... 😌 The small words that make British English so polite."
+},
+"32387bc8": {
+"title": "Upgrade your IELTS Writing Task 1 vocabulary for Band 8! 🎯",
+"url": "https://www.youtube.com/shorts/X6gKevSzMng",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "IELTS Writing Task 1 word swaps for describing line graphs like a Band 8 student. \"Went up\" and \"went down\" aren't grammatically wrong, but they read as conversational. Task 1 is academic writing, and the examiner is mar"
+},
+"6d88bcb2": {
+"title": "IELTS Grammar and Vocabulary for Band 8 Writing (Complex Sentences + Lexical Resource)",
+"url": "https://www.youtube.com/watch?v=2MeBiFaXRz0",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "Grammatical Range and Lexical Resource are half your IELTS Writing score. This lesson covers complex sentence types you can control, and the precise, natural vocabulary examiners reward at Band 8. Check your current band"
+},
+"264fa51a": {
+"title": "Ask HN: Are you going to stop using Claude at work?",
+"url": "https://news.ycombinator.com/item?id=51010756",
+"source": "hackernews",
+"channel": "HN · 489分",
+"desc": ""
+},
+"e04017a3": {
+"title": "Ask HN: Where did you move to from Claude Code",
+"url": "https://news.ycombinator.com/item?id=51002896",
+"source": "hackernews",
+"channel": "HN · 1283分",
+"desc": ""
+},
+"40fc567d": {
+"title": "I Asked Claude Opus 5.6 to Impress Me...",
+"url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Claude Opus and Sonnet 5.6 are here. Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Instagram: http"
+},
+"fc237acb": {
+"title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+"url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+"source": "hackernews",
+"channel": "HN · 1687分",
+"desc": ""
+},
+"16e0dfdd": {
+"title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+"url": "https://github.com/day50-dev/unrefuse",
+"source": "hackernews",
+"channel": "HN · 136分",
+"desc": ""
+},
+"87ae2e17": {
+"title": "With models later than Claude 5.5, structured outputs might never match schema",
+"url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+"source": "hackernews",
+"channel": "HN · 66分",
+"desc": ""
+},
+"c8525344": {
+"title": "llm-anthropic 0.32",
+"url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude"
+},
+"2925fb27": {
+"title": "Why AI is silently making everyone a creator | Inside the next creator economy",
+"url": "https://www.youtube.com/watch?v=jYb8SDka3aw",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Suno is one of the fastest-growing consumer businesses of all time and one of the most under-the-radar success stories in AI. Jack Brody is its chief product officer, leading product, design, growth, and data science. Be"
+},
+"bcadb82f": {
+"title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+"url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+"source": "hackernews",
+"channel": "HN · 232分",
+"desc": ""
+},
+"2ddb016d": {
+"title": "Astra refuses to write code",
+"url": "https://news.ycombinator.com/item?id=51004152",
+"source": "hackernews",
+"channel": "HN · 354分",
+"desc": ""
+},
+"30e6dc65": {
+"title": "Fable 5.2 and Jagged AGI",
+"url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "General, often expert, and sometimes jagged"
+},
+"9b8317a8": {
+"title": "E187 On termine 2025 ensemble !",
+"url": "https://www.youtube.com/watch?v=w52si3lMQUQ",
+"source": "youtube",
+"channel": "innerFrench",
+"desc": "Pour ce dernier épisode de 2025, toute l'équipe d'InnerFrench est réunie pour faire le bilan de l'année. Hugo, Ingrid et Ania vous parle de leurs vies personnelles : quels ont été les grands bouleversements de ces 12 der"
+},
+"ffc9ca49": {
+"title": "30 Months on the Exponential (in Charts)",
+"url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "My new book is out today... what happened since the last one"
 }
 },
 "lr": 0.3,
