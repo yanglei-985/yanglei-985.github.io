@@ -2288,6 +2288,111 @@
 "source": "blog",
 "channel": "One Useful Thing",
 "desc": "My new book is out today... what happened since the last one"
+},
+"1d0025bb": {
+"title": "Tell HN: Claude is stopping my everything",
+"url": "https://news.ycombinator.com/item?id=51019938",
+"source": "hackernews",
+"channel": "HN · 1587分",
+"desc": ""
+},
+"e4a46937": {
+"title": "Quoting Boris Cherny",
+"url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line "
+},
+"5eac95ed": {
+"title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+"url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+"source": "hackernews",
+"channel": "HN · 125分",
+"desc": ""
+},
+"b09cfee4": {
+"title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+"url": "https://github.com/manurueda/dardo",
+"source": "hackernews",
+"channel": "HN · 76分",
+"desc": ""
+},
+"1c798263": {
+"title": "Tell HN: Anthropic doesn't need you forever",
+"url": "https://news.ycombinator.com/item?id=51025030",
+"source": "hackernews",
+"channel": "HN · 247分",
+"desc": ""
+},
+"8d7a9cfe": {
+"title": "Anthropic is speedrunning the \"trust\" problem",
+"url": "https://news.ycombinator.com/item?id=51010557",
+"source": "hackernews",
+"channel": "HN · 348分",
+"desc": ""
+},
+"a1e74513": {
+"title": "Anthropic's \"shadow company\" of AI agents",
+"url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+"source": "hackernews",
+"channel": "HN · 92分",
+"desc": ""
+},
+"7f269a2d": {
+"title": "OpenAI also becomes unusable – what next?",
+"url": "https://news.ycombinator.com/item?id=51025085",
+"source": "hackernews",
+"channel": "HN · 93分",
+"desc": ""
+},
+"2b4b5324": {
+"title": "Ask HN: AI Labs, are there adults in the room?",
+"url": "https://news.ycombinator.com/item?id=51017485",
+"source": "hackernews",
+"channel": "HN · 85分",
+"desc": ""
+},
+"78e03391": {
+"title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+"url": "https://news.ycombinator.com/item?id=51003559",
+"source": "hackernews",
+"channel": "HN · 47分",
+"desc": ""
+},
+"aa719c9d": {
+"title": "Forgejo repo on Codeberg potentially compromised",
+"url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+"source": "hackernews",
+"channel": "HN · 177分",
+"desc": ""
+},
+"80e46129": {
+"title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+"url": "https://latent.space/p/openai-agentic-modes/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding."
+},
+"a62738e9": {
+"title": "Vending-Bench 3",
+"url": "https://andonlabs.com/evals/vending-bench-3",
+"source": "hackernews",
+"channel": "HN · 178分",
+"desc": ""
+},
+"63226f99": {
+"title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+"url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow "
+},
+"58a5eda7": {
+"title": "asgi-gzip 0.4",
+"url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implement"
 }
 },
 "lr": 0.3,
