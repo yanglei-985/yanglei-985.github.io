@@ -2393,6 +2393,111 @@
 "source": "blog",
 "channel": "Simon Willison",
 "desc": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implement"
+},
+"085b3f96": {
+"title": "I Tested An \"AI Travel Agent\" On My Business Trip",
+"url": "https://www.youtube.com/shorts/q91oImliFYw",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "I tested a free AI travel agent on the WORST travel week of my year… during CES in Las Vegas. Head to the link in the pinned comment to try @NavanEdge for yourself! #NavanEdge #AI #AITools #BusinessTravel Discover More: "
+},
+"654d4bfa": {
+"title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+"url": "https://github.com/openai/codex/issues/70477",
+"source": "hackernews",
+"channel": "HN · 460分",
+"desc": ""
+},
+"9bd8647c": {
+"title": "Tell HN: You can't use Claude to improve your SaaS security",
+"url": "https://news.ycombinator.com/item?id=51028412",
+"source": "hackernews",
+"channel": "HN · 60分",
+"desc": ""
+},
+"104af781": {
+"title": "OpenAI has banned composing music in Codex",
+"url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+"source": "hackernews",
+"channel": "HN · 345分",
+"desc": ""
+},
+"a5d44c27": {
+"title": "Did OpenAI just ban Codex from composing music through code?",
+"url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+"source": "hackernews",
+"channel": "HN · 198分",
+"desc": ""
+},
+"2e279c7b": {
+"title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+"url": "https://latent.space/p/ainews-agent-oversight/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 23, 2026 — How three labs supervise the agents helping build their next models."
+},
+"f14dd566": {
+"title": "Tell HN: Merry Christmas",
+"url": "https://news.ycombinator.com/item?id=51039205",
+"source": "hackernews",
+"channel": "HN · 914分",
+"desc": ""
+},
+"e084f0dc": {
+"title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+"url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "Greptile’s customers trusted the bot to merge pull requests before Greptile did. So which changes would CEO Daksh Gupta let through today? His answer depends a lot on whether the diff touches billing. A developer in Lond"
+},
+"3d3bbfa4": {
+"title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+"url": "https://news.ycombinator.com/item?id=51039208",
+"source": "hackernews",
+"channel": "HN · 121分",
+"desc": ""
+},
+"3aba0e6d": {
+"title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+"url": "https://github.com/thom-heinrich/piratecontextprotocol",
+"source": "hackernews",
+"channel": "HN · 197分",
+"desc": ""
+},
+"8b93c825": {
+"title": "OpenAI's AI Took On A Million Dollar Math Problem",
+"url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": ""
+},
+"070e9bd2": {
+"title": "This 3D-Printed “Arm” Is Freakishly Strong",
+"url": "https://www.youtube.com/shorts/SIB2b2K161o",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: ❌ Twiter/X: https://x.com/mreflow 🖼️ Insta"
+},
+"f14ad469": {
+"title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+"url": "https://latent.space/p/yc-ai/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) "
+},
+"ceb5b124": {
+"title": "The Shape of the Thing",
+"url": "https://www.oneusefulthing.org/p/the-shape-of-the-thing",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "Where we are right now, and what likely happens next"
+},
+"d00f9c49": {
+"title": "Machines I Built in My Sleep",
+"url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "Led by Opus 5.6, things are changing fast"
 }
 },
 "lr": 0.3,
