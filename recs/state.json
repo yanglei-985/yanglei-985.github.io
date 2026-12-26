@@ -2498,6 +2498,111 @@
 "source": "blog",
 "channel": "One Useful Thing",
 "desc": "Led by Opus 5.6, things are changing fast"
+},
+"0976a014": {
+"title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+"url": "https://news.ycombinator.com/item?id=51050528",
+"source": "hackernews",
+"channel": "HN · 260分",
+"desc": ""
+},
+"ee56aca7": {
+"title": "Pelican brass band Christmas carols",
+"url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gif"
+},
+"0825ed05": {
+"title": "Windows 3.1 source code from OS/2 leaked",
+"url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+"source": "hackernews",
+"channel": "HN · 162分",
+"desc": ""
+},
+"03d41d22": {
+"title": "What's New in Ruby 4.1",
+"url": "https://nithinbekal.com/posts/ruby-4-1/",
+"source": "hackernews",
+"channel": "HN · 272分",
+"desc": ""
+},
+"1b5d2d45": {
+"title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+"url": "https://github.com/cl3m/swift-native",
+"source": "hackernews",
+"channel": "HN · 41分",
+"desc": ""
+},
+"58573274": {
+"title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+"url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here: https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-ellip"
+},
+"61ee4737": {
+"title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+"url": "https://wikimile.com/",
+"source": "hackernews",
+"channel": "HN · 96分",
+"desc": ""
+},
+"d2a5c663": {
+"title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+"url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+"source": "youtube",
+"channel": "Two Minute Papers",
+"desc": ""
+},
+"da99260f": {
+"title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+"url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of"
+},
+"befd6a6c": {
+"title": "Ask HN: How are you staying sane with Agentic coding?",
+"url": "https://news.ycombinator.com/item?id=51028081",
+"source": "hackernews",
+"channel": "HN · 43分",
+"desc": ""
+},
+"e26a3f3b": {
+"title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+"url": "https://latent.space/p/greptile/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to..."
+},
+"4b65ff4a": {
+"title": "Does software architecture still matter when AI writes all the code?",
+"url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+"source": "hackernews",
+"channel": "HN · 58分",
+"desc": ""
+},
+"c2c1671e": {
+"title": "What AI Researchers Saw, Before Their Demand to ‘Pace’ AI",
+"url": "https://www.youtube.com/watch?v=J3ljHm57yU0",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "Why has it been the last few days that the calls to come to pace the frontier AI have come so loudly? The safety warnings, and lab leader messages? Let’s explore the six axes that the researchers are looking at, the inci"
+},
+"f26d497f": {
+"title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+"url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans"
+},
+"4b41918b": {
+"title": "An opinionated guide to which AI to use to do stuff",
+"url": "https://www.oneusefulthing.org/p/an-opinionated-guide-to-which-ai-b22",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "The Summer 2026 Edition"
 }
 },
 "lr": 0.3,
