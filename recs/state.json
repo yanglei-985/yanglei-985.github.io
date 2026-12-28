@@ -2708,6 +2708,111 @@
 "source": "blog",
 "channel": "Latent Space",
 "desc": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company."
+},
+"45ebc177": {
+"title": "Master IELTS Listening by spotting synonyms, not exact words! 🎯",
+"url": "https://www.youtube.com/shorts/sBITXI-8lAo",
+"source": "youtube",
+"channel": "E2 IELTS",
+"desc": "IELTS Listening isn’t about hearing every word. It’s about catching synonyms. The exam almost never uses the exact wording from the audio in the answer options. “Sustainable materials” becomes “environmentally friendly.”"
+},
+"5c70d967": {
+"title": "Ask HN: What skills do you want to develop or improve in 2027?",
+"url": "https://news.ycombinator.com/item?id=51067587",
+"source": "hackernews",
+"channel": "HN · 59分",
+"desc": ""
+},
+"89fd9979": {
+"title": "Windows 3.1 source code leaked",
+"url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+"source": "hackernews",
+"channel": "HN · 155分",
+"desc": ""
+},
+"2425c519": {
+"title": "What Music History Says About AI",
+"url": "https://www.youtube.com/shorts/EnVM0kVMoHg",
+"source": "youtube",
+"channel": "Lenny's Podcast",
+"desc": "Bob Dylan got booed for playing the electric guitar. Suno CPO Jack Brody shares what music history can teach us about the future of AI adoption."
+},
+"6955e7bf": {
+"title": "Sonic the Hedgehog 1 and 2 source code",
+"url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+"source": "hackernews",
+"channel": "HN · 43分",
+"desc": ""
+},
+"3e866601": {
+"title": "Ask HN: What software is made by humans?",
+"url": "https://news.ycombinator.com/item?id=51073954",
+"source": "hackernews",
+"channel": "HN · 59分",
+"desc": ""
+},
+"05a4a383": {
+"title": "Endings and Beginnings",
+"url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who ha"
+},
+"b3d7b741": {
+"title": "Ask HN: How to use left over tokens of LLM subscriptions",
+"url": "https://news.ycombinator.com/item?id=51053043",
+"source": "hackernews",
+"channel": "HN · 50分",
+"desc": ""
+},
+"97e87e4d": {
+"title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+"url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. "
+},
+"800611a4": {
+"title": "Publishing Git repos with a static site generator",
+"url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which suppor"
+},
+"5526d24f": {
+"title": "IN the Car but ON the Bus?! The Rule Nobody Taught You",
+"url": "https://www.youtube.com/watch?v=xFTiUeCLF_c",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "📄 Your lesson PDF - https://ex.ewl.info/pdf276 🎓 My English courses (Use 'YOUTUBE15' to save 15%) - https://englishwithlucy.com/courses/ 🎯 Find out your English level with my level test - https://bit.ly/EnglishLevelTest1"
+},
+"76335b00": {
+"title": "Stop saying 'intelligent': 4 words to use instead",
+"url": "https://www.youtube.com/shorts/7b_oVNtxE7A",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "Astute, erudite, shrewd or brainy? Which kind of clever are you? Tell me below!"
+},
+"f02bed76": {
+"title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+"url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasett"
+},
+"4d912fc1": {
+"title": "The Overhang",
+"url": "https://www.oneusefulthing.org/p/the-overhang",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "Using your deep knowledge, wide knowledge, taste, and agency"
+},
+"19e4dc18": {
+"title": "4 English words that are pure joy to say",
+"url": "https://www.youtube.com/shorts/CF6uONjMDLo",
+"source": "youtube",
+"channel": "English with Lucy",
+"desc": "These might be my favourite words in English... or maybe just the most fun to say. 😄 Which one is your favourite? Tell me below!"
 }
 },
 "lr": 0.3,
