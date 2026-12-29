@@ -2813,6 +2813,111 @@
 "source": "youtube",
 "channel": "English with Lucy",
 "desc": "These might be my favourite words in English... or maybe just the most fun to say. 😄 Which one is your favourite? Tell me below!"
+},
+"97701190": {
+"title": "Using Codex for echolocation on a Pixel 8",
+"url": "https://corlin.io/echo-orbit",
+"source": "hackernews",
+"channel": "HN · 97分",
+"desc": ""
+},
+"0d7fc465": {
+"title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+"url": "https://latent.space/p/ai-media-2026/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time."
+},
+"b476f39c": {
+"title": "The recovery of the Morris Worm's original source code, after 38 years",
+"url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+"source": "hackernews",
+"channel": "HN · 156分",
+"desc": ""
+},
+"9b66bf3e": {
+"title": "Tell HN: I am still not convinced",
+"url": "https://news.ycombinator.com/item?id=51092820",
+"source": "hackernews",
+"channel": "HN · 272分",
+"desc": ""
+},
+"57258d6f": {
+"title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+"url": "https://echo.ls/smb1-ace/",
+"source": "hackernews",
+"channel": "HN · 110分",
+"desc": ""
+},
+"c020cbb9": {
+"title": "Quoting Sholto Douglas, Anthropic",
+"url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are ma"
+},
+"0b7551ed": {
+"title": "Datasette Edit (Datasette Advent Day 23)",
+"url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Dat"
+},
+"a6b7522d": {
+"title": "datasette-export-database 0.3a3",
+"url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another proje"
+},
+"d10ab643": {
+"title": "Agency and Agents",
+"url": "https://www.oneusefulthing.org/p/agency-and-agents",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "From the Hugging Face Incident to Twilight Factories"
+},
+"5b078482": {
+"title": "A Guide to Which AI to Use in the Agentic Era",
+"url": "https://www.oneusefulthing.org/p/a-guide-to-which-ai-to-use-in-the",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "It's not just chatbots anymore"
+},
+"bb0619f5": {
+"title": "The Shape of AI: Jaggedness, Bottlenecks and Salients",
+"url": "https://www.oneusefulthing.org/p/the-shape-of-ai-jaggedness-bottlenecks",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "And why Nano Banana Pro is such a big deal"
+},
+"9bfff5fc": {
+"title": "The twilight of the chatbots",
+"url": "https://www.oneusefulthing.org/p/the-twilight-of-the-chatbots",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "How work changes along the exponential"
+},
+"d7fda5e9": {
+"title": "Fetching and streaming user-provided URLs with safehttpx",
+"url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request"
+},
+"b5a9efd7": {
+"title": "Sign of the future: GPT-5.5 ",
+"url": "https://www.oneusefulthing.org/p/sign-of-the-future-gpt-55",
+"source": "blog",
+"channel": "One Useful Thing",
+"desc": "One impressive step on the curve"
+},
+"4a189c12": {
+"title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+"url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to imp"
 }
 },
 "lr": 0.3,
