@@ -2918,6 +2918,111 @@
 "source": "blog",
 "channel": "Simon Willison",
 "desc": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to imp"
+},
+"0ff3176e": {
+"title": "What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer",
+"url": "https://www.youtube.com/watch?v=Qsw8ZwEOick",
+"source": "youtube",
+"channel": "Latent Space",
+"desc": "A voice agent says goodbye. You say goodbye. Who hangs up? That tiny decision tells you a lot about how hard it is to build software you can talk to. Kwindla Hultman Kramer (@kwindla), Daily cofounder, Pipecat creator an"
+},
+"cc5c529b": {
+"title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+"url": "https://latent.space/p/ainews-declaude/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic."
+},
+"725b5a3d": {
+"title": "Anthropic under fire for hoovering up metadata on Claude users",
+"url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+"source": "hackernews",
+"channel": "HN · 81分",
+"desc": ""
+},
+"fcc5f46f": {
+"title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+"url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+"source": "hackernews",
+"channel": "HN · 251分",
+"desc": ""
+},
+"c85e0fad": {
+"title": "Datasette video advent calendar retrospective",
+"url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the"
+},
+"5008a886": {
+"title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+"url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+"source": "hackernews",
+"channel": "HN · 193分",
+"desc": ""
+},
+"c702b390": {
+"title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+"url": "https://buildwithchorus.com/review",
+"source": "hackernews",
+"channel": "HN · 55分",
+"desc": ""
+},
+"89e837ec": {
+"title": "Ask HN: Why Build a Software Factory?",
+"url": "https://news.ycombinator.com/item?id=51103021",
+"source": "hackernews",
+"channel": "HN · 70分",
+"desc": ""
+},
+"11ea5e64": {
+"title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+"url": "https://latent.space/p/dailygram/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head "
+},
+"7abb80c7": {
+"title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+"url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+"source": "hackernews",
+"channel": "HN · 42分",
+"desc": ""
+},
+"e66d9435": {
+"title": "Show HN: Stem Fission, a new music source separation model",
+"url": "https://github.com/facebookresearch/stem-fission",
+"source": "hackernews",
+"channel": "HN · 154分",
+"desc": ""
+},
+"8287aca1": {
+"title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+"url": "https://news.ycombinator.com/item?id=51109643",
+"source": "hackernews",
+"channel": "HN · 55分",
+"desc": ""
+},
+"01b44714": {
+"title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+"url": "https://github.com/colombo-77/trapman",
+"source": "hackernews",
+"channel": "HN · 74分",
+"desc": ""
+},
+"6ab88be4": {
+"title": "Jarvis",
+"url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generat"
+},
+"3c17946a": {
+"title": "Quoting Hang Xu",
+"url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding"
 }
 },
 "lr": 0.3,
