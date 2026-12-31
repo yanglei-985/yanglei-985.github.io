@@ -3023,6 +3023,69 @@
 "source": "blog",
 "channel": "Simon Willison",
 "desc": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding"
+},
+"b9f663e3": {
+"title": "Claude 5.6 now bans genealogical research?",
+"url": "https://imgur.com/a/3YQon9a",
+"source": "hackernews",
+"channel": "HN · 114分",
+"desc": ""
+},
+"86179b0a": {
+"title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+"url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+"source": "hackernews",
+"channel": "HN · 56分",
+"desc": ""
+},
+"ff6b64ca": {
+"title": "Beating Neural Nets with Code",
+"url": "https://trinkle23897.github.io/beating-neural-nets/",
+"source": "hackernews",
+"channel": "HN · 317分",
+"desc": ""
+},
+"6a48503c": {
+"title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+"url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+"source": "hackernews",
+"channel": "HN · 53分",
+"desc": ""
+},
+"ee22939b": {
+"title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+"url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own"
+},
+"8637316a": {
+"title": "Quoting Amos Wenger",
+"url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no "
+},
+"05f2e87f": {
+"title": "Quoting Helen Toner",
+"url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of th"
+},
+"bbed9cdd": {
+"title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+"url": "https://latent.space/p/ainews-gemini-4-breach/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "December 29, 2026 — CFP closes tomorrow!"
+},
+"e4995343": {
+"title": "‘We may release models we can’t control’: Amodei, Altman … and Gemini Carbon",
+"url": "https://www.youtube.com/watch?v=0Kw6_DTZPrY",
+"source": "youtube",
+"channel": "AI Explained",
+"desc": "You know what, by AI standards, it might not have been the craziest week, but that doesn’t mean several headline-worthy things happened - from Altman and Anthropic implying they would release models they can’t control, w"
 }
 },
 "lr": 0.3,
