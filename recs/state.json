@@ -3191,6 +3191,111 @@
 "source": "hackernews",
 "channel": "HN · 69分",
 "desc": ""
+},
+"9462b29e": {
+"title": "Newer Claude seems more willing to implement user tracking",
+"url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+"source": "hackernews",
+"channel": "HN · 268分",
+"desc": ""
+},
+"85599a78": {
+"title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+"url": "https://pathguided.com/reports/workhorses",
+"source": "hackernews",
+"channel": "HN · 66分",
+"desc": ""
+},
+"a1c0dc4d": {
+"title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+"url": "https://github.com/openai/codex/issues/71902",
+"source": "hackernews",
+"channel": "HN · 972分",
+"desc": ""
+},
+"dba37929": {
+"title": "OoOpsie: watch a CPU run code out of order",
+"url": "https://ooopsie.dev/#program=sum-array",
+"source": "hackernews",
+"channel": "HN · 274分",
+"desc": ""
+},
+"0107222d": {
+"title": "Ask HN: What tools are you using to avoid AI lock in?",
+"url": "https://news.ycombinator.com/item?id=51147014",
+"source": "hackernews",
+"channel": "HN · 322分",
+"desc": ""
+},
+"571099ea": {
+"title": "How not to release historic source code (2024)",
+"url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+"source": "hackernews",
+"channel": "HN · 112分",
+"desc": ""
+},
+"da5bd506": {
+"title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+"url": "https://henrygetz.github.io/PhotoBomb3D/",
+"source": "hackernews",
+"channel": "HN · 54分",
+"desc": ""
+},
+"5288895b": {
+"title": "AI News: Anthropic Really Messed This Up",
+"url": "https://www.youtube.com/watch?v=djqWBt0TY1A",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Here's the AI News you probably missed Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: https://x.com/mreflow https://instagram.com/mr.efl"
+},
+"fe132b61": {
+"title": "I Used Photoshop With NO HANDS",
+"url": "https://www.youtube.com/shorts/gkcx22Z7lqs",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "I made my next YouTube thumbnail in Photoshop without touching my mouse ONCE. With @OpenAI new Skydive feature, you can control your computer just by talking to ChatGPT. You can even interrupt it and change your mind whi"
+},
+"9bc9cd26": {
+"title": "Tell HN: Today I have some hope about programming",
+"url": "https://news.ycombinator.com/item?id=51142125",
+"source": "hackernews",
+"channel": "HN · 157分",
+"desc": ""
+},
+"20a19a1c": {
+"title": "2026 in LLMs: The year of tools in a loop",
+"url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transf"
+},
+"3218dfc1": {
+"title": "The Most Powerful ChatGPT 6.3 Astra Prompts",
+"url": "https://www.youtube.com/shorts/KlnjMNbRzaQ",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: https://x.com/mreflow https://instagram.co"
+},
+"3625fbc0": {
+"title": "Why I have mixed feelings about Anthropic...",
+"url": "https://www.youtube.com/shorts/JvNhxEwfWo4",
+"source": "youtube",
+"channel": "Matt Wolfe",
+"desc": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: https://futuretools.io/ 📰 Weekly Newsletter: https://futuretools.io/newsletter Socials: https://x.com/mreflow https://instagram.co"
+},
+"58aa2234": {
+"title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+"url": "https://latent.space/p/2026-recap/",
+"source": "blog",
+"channel": "Latent Space",
+"desc": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz"
+},
+"e1ebf6e7": {
+"title": "unkernel",
+"url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+"source": "blog",
+"channel": "Simon Willison",
+"desc": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've pr"
 }
 },
 "lr": 0.3,
